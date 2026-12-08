@@ -51,6 +51,8 @@ kl-rapid-rail-demand-analysis/
 ├── notebooks/
 │   ├── 00_project_setup.ipynb      # Project scope, research questions, and environment overview
 │   └── 01_data_acquisition.ipynb   # Automated ingestion, schema inspection, checksums & verification
+│   ├── 02_data_validation.ipynb    # Schema checks, completeness audits, outlier & ID gap profiling
+│   └── 03_data_cleaning.ipynb      # Label parsing, A0 rollup reconciliation, flagging & interim export
 ├── DATA_SOURCES.md                 # Detailed documentation of data schemas and endpoints
 ├── README.md                       # Project documentation
 └── requirements.txt                # Python dependencies
@@ -62,7 +64,7 @@ kl-rapid-rail-demand-analysis/
 
 - [x] **Phase 0: Project Setup (`00_project_setup.ipynb`)** – Defined objectives, research questions, and virtual environment dependencies.
 - [x] **Phase 1: Data Acquisition (`01_data_acquisition.ipynb`)** – Built an atomic, stream-based ingestion pipeline to fetch `rapidrail_2026_daily.parquet` (5,900,700 rows) and Prasarana GTFS Static data, verified archive integrity, inspected Parquet/GTFS schemas without memory overhead, and logged SHA-256 checksums to `acquisition_metadata.json`.
-- [ ] **Phase 2: Data Validation & Cleaning (`02_data_cleaning.ipynb`)** – Filter aggregate `A0: All Stations` summary rows, parse composite `<ID>: <Station Name>` strings, standardize station identifiers across OD and GTFS tables, and export clean Parquet tables.
+- [x] **Phase 2: Data Validation & Cleaning (`02_data_cleaning.ipynb`)** – Filter aggregate `A0: All Stations` summary rows, parse composite `<ID>: <Station Name>` strings, standardize station identifiers across OD and GTFS tables, and export clean Parquet tables.
 - [ ] **Phase 3: Exploratory & Geospatial Analysis (`03_eda_geospatial.ipynb`)** – Analyze temporal demand patterns, top OD corridors, and interactive station/route maps with `GeoPandas` and `Folium`.
 - [ ] **Phase 4: Ridership Forecasting (`04_ridership_forecasting.ipynb`)** – Engineer temporal/lag features and evaluate baseline regression models using `scikit-learn`.
 - [ ] **Phase 5: Power BI Dashboard** – Build an interactive executive dashboard for station and corridor demand exploration.

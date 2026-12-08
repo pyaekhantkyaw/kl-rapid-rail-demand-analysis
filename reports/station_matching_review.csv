@@ -1,0 +1,167 @@
+id,od_name,stop_id,stop_name,status
+AG01,Sentul Timur,,,Unmatched
+AG02,Sentul,,,Unmatched
+AG03,Titiwangsa,,,Unmatched
+AG04,PWTC,,,Unmatched
+AG05,Sultan Ismail,,,Unmatched
+AG06,Bandaraya,,,Unmatched
+AG07,Masjid Jamek,,,Unmatched
+AG08,Plaza Rakyat,,,Unmatched
+AG09,Hang Tuah,,,Unmatched
+AG10,Pudu,AG10,PUDU,Aligned
+AG11,Chan Sow Lin,AG11,CHAN SOW LIN,Aligned
+AG12,Miharja,AG12,MIHARJA,Aligned
+AG13,Maluri,AG13,MALURI,Aligned
+AG14,Pandan Jaya,AG14,PANDAN JAYA,Aligned
+AG15,Pandan Indah,AG15,PANDAN INDAH,Aligned
+AG16,Cempaka,AG16,CEMPAKA,Aligned
+AG17,Cahaya,AG17,CAHAYA,Aligned
+AG18,Ampang,AG18,AMPANG,Aligned
+KG04,Kwasa Damansara,KG04,KWASA DAMANSARA,Aligned
+KG05,Kwasa Sentral,KG05,KWASA SENTRAL,Aligned
+KG06,Kota Damansara,KG06,KOTA DAMANSARA,Aligned
+KG07,Surian,KG07,SURIAN,Aligned
+KG08,Mutiara Damansara,KG08,MUTIARA DAMANSARA,Aligned
+KG09,Bandar Utama,KG09,BANDAR UTAMA,Aligned
+KG10,TTDI,KG10,TAMAN TUN DR ISMAIL,Review name
+KG12,Phileo Damansara,KG12,PHILEO DAMANSARA,Aligned
+KG13,Pusat Bandar Damansara,KG13,PUSAT BANDAR DAMANSARA,Aligned
+KG14,Semantan,KG14,SEMANTAN,Aligned
+KG15,Muzium Negara,KG15,MUZIUM NEGARA,Aligned
+KG16,Pasar Seni,KG16,PASAR SENI,Aligned
+KG17,Merdeka,KG17,MERDEKA,Aligned
+KG18,Bukit Bintang,,,Unmatched
+KG20,Tun Razak Exchange,KG20,TUN RAZAK EXCHANGE,Aligned
+KG21,Cochrane,KG21,COCHRANE,Aligned
+KG22,Maluri,KG22,MALURI,Aligned
+KG23,Taman Pertama,KG23,TAMAN PERTAMA,Aligned
+KG24,Taman Midah,KG24,TAMAN MIDAH,Aligned
+KG25,Taman Mutiara,KG25,TAMAN MUTIARA,Aligned
+KG26,Taman Connaught,KG26,TAMAN CONNAUGHT,Aligned
+KG27,Taman Suntex,KG27,TAMAN SUNTEX,Aligned
+KG28,Sri Raya,KG28,SRI RAYA,Aligned
+KG29,Bandar Tun Hussien Onn,KG29,BANDAR TUN HUSSEIN ONN,Review name
+KG30,Batu 11 Cheras,KG30,BATU 11 CHERAS,Aligned
+KG31,Bukit Dukung,KG31,BUKIT DUKUNG,Aligned
+KG33,Sungai Jernih,KG33,SUNGAI JERNIH,Aligned
+KG34,Stadium Kajang,KG34,STADIUM KAJANG,Aligned
+KG35,Kajang,KG35,KAJANG,Aligned
+KJ01,Gombak,,,Unmatched
+KJ02,Taman Melati,,,Unmatched
+KJ03,Wangsa Maju,,,Unmatched
+KJ04,Sri Rampai,,,Unmatched
+KJ05,Setiawangsa,,,Unmatched
+KJ06,Jelatek,,,Unmatched
+KJ07,Dato' Keramat,,,Unmatched
+KJ08,Damai,,,Unmatched
+KJ09,Ampang Park,,,Unmatched
+KJ10,KLCC,KJ10,KLCC,Aligned
+KJ11,Kampung Baru,KJ11,KAMPUNG BARU - CBP COOPBANK PERTAMA,Review name
+KJ12,Dang Wangi,KJ12,DANG WANGI,Aligned
+KJ13,Masjid Jamek,KJ13,MASJID JAMEK,Aligned
+KJ14,Pasar Seni,KJ14,PASAR SENI,Aligned
+KJ15,KL Sentral,KJ15,KL SENTRAL - REDONE,Review name
+KJ16,Bank Rakyat Bangsar,KJ16,BANGSAR - BANK RAKYAT,Review name
+KJ17,Abdullah Hukum,KJ17,ABDULLAH HUKUM,Aligned
+KJ18,Kerinchi,KJ18,KERINCHI,Aligned
+KJ19,Universiti,KJ19,UNIVERSITI,Aligned
+KJ20,Taman Jaya,KJ20,TAMAN JAYA,Aligned
+KJ21,Asia Jaya,KJ21,ASIA JAYA,Aligned
+KJ22,Taman Paramount,KJ22,TAMAN PARAMOUNT,Aligned
+KJ23,Taman Bahagia,KJ23,TAMAN BAHAGIA,Aligned
+KJ24,Kelana Jaya,KJ24,KELANA JAYA,Aligned
+KJ25,Lembah Subang,KJ25,LEMBAH SUBANG,Aligned
+KJ26,Ara Damansara,KJ26,ARA DAMANSARA,Aligned
+KJ27,Cgc Glenmarie,KJ27,GLENMARIE,Review name
+KJ28,Subang Jaya,KJ28,SUBANG JAYA,Aligned
+KJ29,SS 15,KJ29,SS 15,Aligned
+KJ30,SS 18,KJ30,SS 18,Aligned
+KJ31,USJ 7,KJ31,USJ 7,Aligned
+KJ32,Taipan,KJ32,TAIPAN,Aligned
+KJ33,Wawasan,KJ33,WAWASAN,Aligned
+KJ34,USJ 21,KJ34,USJ 21,Aligned
+KJ35,Alam Megah,KJ35,ALAM MEGAH,Aligned
+KJ36,Subang Alam,KJ36,SUBANG ALAM,Aligned
+MR01,KL Sentral,,,Unmatched
+MR02,Tun Sambanthan,,,Unmatched
+MR03,Maharajalela,,,Unmatched
+MR04,Hang Tuah,,,Unmatched
+MR05,Imbi,,,Unmatched
+MR06,Bukit Bintang,,,Unmatched
+MR07,Raja Chulan,,,Unmatched
+MR08,Bukit Nanas,,,Unmatched
+MR09,Medan Tuanku,,,Unmatched
+MR10,Chow Kit,MR10,CHOW KIT,Aligned
+MR11,Titiwangsa,MR11,TITIWANGSA,Aligned
+PYL03,Kampung Selamat,,,Unmatched
+PYL04,Sungai Buloh,,,Unmatched
+PYL05,Damansara Damai,,,Unmatched
+PYL06,Sri Damansara Barat,,,Unmatched
+PYL07,Sri Damansara Sentral,,,Unmatched
+PYL08,Sri Damansara Timur,,,Unmatched
+PYL09,Metro Prima,,,Unmatched
+PYL10,Kepong Baru,,,Unmatched
+PYL11,Jinjang,,,Unmatched
+PYL12,Sri Delima,,,Unmatched
+PYL13,Kampung Batu,,,Unmatched
+PYL14,Kentomen,,,Unmatched
+PYL15,Jalan Ipoh,,,Unmatched
+PYL16,Sentul Barat,,,Unmatched
+PYL17,Titiwangsa,,,Unmatched
+PYL18,Hospital Kuala Lumpur,,,Unmatched
+PYL19,Raja Uda,,,Unmatched
+PYL20,Ampang Park,,,Unmatched
+PYL21,Persiaran KLCC,,,Unmatched
+PYL22,Conlay,,,Unmatched
+PYL24,Chan Sow Lin,,,Unmatched
+PYL27,Kuchai,,,Unmatched
+PYL28,Taman Naga Emas,,,Unmatched
+PYL29,Sungai Besi,,,Unmatched
+PYL31,Serdang Raya Utara,,,Unmatched
+PYL32,Serdang Raya Selatan,,,Unmatched
+PYL33,Serdang Jaya,,,Unmatched
+PYL34,UPM,,,Unmatched
+PYL36,Taman Equine,,,Unmatched
+PYL37,Putra Permai,,,Unmatched
+PYL38,16 Sierra,,,Unmatched
+PYL39,Cyberjaya Utara,,,Unmatched
+PYL40,Cyberjaya City Centre,,,Unmatched
+PYL41,Putrajaya Sentral,,,Unmatched
+SA01,Bandar Utama,,,Unmatched
+SA02,Kayu Ara,,,Unmatched
+SA03,Bandar Utama 11,,,Unmatched
+SA05,Damansara Idaman,,,Unmatched
+SA06,Subang,,,Unmatched
+SA07,Glenmarie 2,,,Unmatched
+SA09,Kerjaya,,,Unmatched
+SA10,Stadium Shah Alam,SA10,STADIUM SHAH ALAM,Aligned
+SA12,Dato' Menteri - SA Sentral,SA12,DATO' MENTERI - SA SENTRAL,Aligned
+SA14,UiTM Shah Alam,SA14,UITM SHAH ALAM,Aligned
+SA15,Seksyen 7,SA15,SEKSYEN 7 - PETWORLD,Review name
+SA17,Bandar Baru Klang,SA17,BANDAR BARU KLANG,Aligned
+SA18,Pasar Klang,SA18,PASAR KLANG,Aligned
+SA19,Jalan Meru,SA19,JALAN MERU,Aligned
+SA20,Jambatan Kota,SA20,JAMBATAN KOTA,Aligned
+SA21,Taman Selatan,SA21,TAMAN SELATAN,Aligned
+SA22,Seri Andalas,SA22,SERI ANDALAS,Aligned
+SA23,Klang Jaya,SA23,KLANG JAYA,Aligned
+SA24,Bandar Bukit Tinggi,SA24,BANDAR BUKIT TINGGI,Aligned
+SA26,Johan Setia,SA26,JOHAN SETIA,Aligned
+SP12,Cheras,SP12,CHERAS,Aligned
+SP13,Salak Selatan,SP13,SALAK SELATAN,Aligned
+SP14,Bandar Tun Razak,SP14,BANDAR TUN RAZAK,Aligned
+SP15,Bandar Tasik Selatan,SP15,BANDAR TASIK SELATAN,Aligned
+SP16,Sungai Besi,SP16,SUNGAI BESI,Aligned
+SP17,Bukit Jalil,SP17,BUKIT JALIL,Aligned
+SP18,Sri Petaling,SP18,SRI PETALING,Aligned
+SP19,Awan Besar,SP19,AWAN BESAR,Aligned
+SP20,Muhibbah,SP20,MUHIBBAH,Aligned
+SP21,Alam Sutera,SP21,ALAM SUTERA,Aligned
+SP22,Kinrara,SP22,KINRARA BK5,Review name
+SP24,IOI Puchong Jaya,SP24,IOI PUCHONG JAYA,Aligned
+SP25,Pusat Bandar Puchong,SP25,PUSAT BANDAR PUCHONG,Aligned
+SP26,Taman Perindustrian Puchong,SP26,TAMAN PERINDUSTRIAN PUCHONG,Aligned
+SP27,Bandar Puteri,SP27,BANDAR PUTERI,Aligned
+SP28,Puchong Perdana,SP28,PUCHONG PERDANA,Aligned
+SP29,Puchong Prima,SP29,PUCHONG PRIMA,Aligned
+SP31,Putra Heights,SP31,PUTRA HEIGHTS,Aligned

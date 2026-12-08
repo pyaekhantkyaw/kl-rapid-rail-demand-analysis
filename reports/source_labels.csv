@@ -1,0 +1,168 @@
+label,id,name,summary
+A0: All Stations,A0,All Stations,True
+AG01: Sentul Timur,AG01,Sentul Timur,False
+AG02: Sentul,AG02,Sentul,False
+AG03: Titiwangsa,AG03,Titiwangsa,False
+AG04: PWTC,AG04,PWTC,False
+AG05: Sultan Ismail,AG05,Sultan Ismail,False
+AG06: Bandaraya,AG06,Bandaraya,False
+AG07: Masjid Jamek,AG07,Masjid Jamek,False
+AG08: Plaza Rakyat,AG08,Plaza Rakyat,False
+AG09: Hang Tuah,AG09,Hang Tuah,False
+AG10: Pudu,AG10,Pudu,False
+AG11: Chan Sow Lin,AG11,Chan Sow Lin,False
+AG12: Miharja,AG12,Miharja,False
+AG13: Maluri,AG13,Maluri,False
+AG14: Pandan Jaya,AG14,Pandan Jaya,False
+AG15: Pandan Indah,AG15,Pandan Indah,False
+AG16: Cempaka,AG16,Cempaka,False
+AG17: Cahaya,AG17,Cahaya,False
+AG18: Ampang,AG18,Ampang,False
+KG04: Kwasa Damansara,KG04,Kwasa Damansara,False
+KG05: Kwasa Sentral,KG05,Kwasa Sentral,False
+KG06: Kota Damansara,KG06,Kota Damansara,False
+KG07: Surian,KG07,Surian,False
+KG08: Mutiara Damansara,KG08,Mutiara Damansara,False
+KG09: Bandar Utama,KG09,Bandar Utama,False
+KG10: TTDI,KG10,TTDI,False
+KG12: Phileo Damansara,KG12,Phileo Damansara,False
+KG13: Pusat Bandar Damansara,KG13,Pusat Bandar Damansara,False
+KG14: Semantan,KG14,Semantan,False
+KG15: Muzium Negara,KG15,Muzium Negara,False
+KG16: Pasar Seni,KG16,Pasar Seni,False
+KG17: Merdeka,KG17,Merdeka,False
+KG18: Bukit Bintang,KG18,Bukit Bintang,False
+KG20: Tun Razak Exchange,KG20,Tun Razak Exchange,False
+KG21: Cochrane,KG21,Cochrane,False
+KG22: Maluri,KG22,Maluri,False
+KG23: Taman Pertama,KG23,Taman Pertama,False
+KG24: Taman Midah,KG24,Taman Midah,False
+KG25: Taman Mutiara,KG25,Taman Mutiara,False
+KG26: Taman Connaught,KG26,Taman Connaught,False
+KG27: Taman Suntex,KG27,Taman Suntex,False
+KG28: Sri Raya,KG28,Sri Raya,False
+KG29: Bandar Tun Hussien Onn,KG29,Bandar Tun Hussien Onn,False
+KG30: Batu 11 Cheras,KG30,Batu 11 Cheras,False
+KG31: Bukit Dukung,KG31,Bukit Dukung,False
+KG33: Sungai Jernih,KG33,Sungai Jernih,False
+KG34: Stadium Kajang,KG34,Stadium Kajang,False
+KG35: Kajang,KG35,Kajang,False
+KJ01: Gombak,KJ01,Gombak,False
+KJ02: Taman Melati,KJ02,Taman Melati,False
+KJ03: Wangsa Maju,KJ03,Wangsa Maju,False
+KJ04: Sri Rampai,KJ04,Sri Rampai,False
+KJ05: Setiawangsa,KJ05,Setiawangsa,False
+KJ06: Jelatek,KJ06,Jelatek,False
+KJ07: Dato' Keramat,KJ07,Dato' Keramat,False
+KJ08: Damai,KJ08,Damai,False
+KJ09: Ampang Park,KJ09,Ampang Park,False
+KJ10: KLCC,KJ10,KLCC,False
+KJ11: Kampung Baru,KJ11,Kampung Baru,False
+KJ12: Dang Wangi,KJ12,Dang Wangi,False
+KJ13: Masjid Jamek,KJ13,Masjid Jamek,False
+KJ14: Pasar Seni,KJ14,Pasar Seni,False
+KJ15: KL Sentral,KJ15,KL Sentral,False
+KJ16: Bank Rakyat Bangsar,KJ16,Bank Rakyat Bangsar,False
+KJ17: Abdullah Hukum,KJ17,Abdullah Hukum,False
+KJ18: Kerinchi,KJ18,Kerinchi,False
+KJ19: Universiti,KJ19,Universiti,False
+KJ20: Taman Jaya,KJ20,Taman Jaya,False
+KJ21: Asia Jaya,KJ21,Asia Jaya,False
+KJ22: Taman Paramount,KJ22,Taman Paramount,False
+KJ23: Taman Bahagia,KJ23,Taman Bahagia,False
+KJ24: Kelana Jaya,KJ24,Kelana Jaya,False
+KJ25: Lembah Subang,KJ25,Lembah Subang,False
+KJ26: Ara Damansara,KJ26,Ara Damansara,False
+KJ27: Cgc Glenmarie,KJ27,Cgc Glenmarie,False
+KJ28: Subang Jaya,KJ28,Subang Jaya,False
+KJ29: SS 15,KJ29,SS 15,False
+KJ30: SS 18,KJ30,SS 18,False
+KJ31: USJ 7,KJ31,USJ 7,False
+KJ32: Taipan,KJ32,Taipan,False
+KJ33: Wawasan,KJ33,Wawasan,False
+KJ34: USJ 21,KJ34,USJ 21,False
+KJ35: Alam Megah,KJ35,Alam Megah,False
+KJ36: Subang Alam,KJ36,Subang Alam,False
+MR01: KL Sentral,MR01,KL Sentral,False
+MR02: Tun Sambanthan,MR02,Tun Sambanthan,False
+MR03: Maharajalela,MR03,Maharajalela,False
+MR04: Hang Tuah,MR04,Hang Tuah,False
+MR05: Imbi,MR05,Imbi,False
+MR06: Bukit Bintang,MR06,Bukit Bintang,False
+MR07: Raja Chulan,MR07,Raja Chulan,False
+MR08: Bukit Nanas,MR08,Bukit Nanas,False
+MR09: Medan Tuanku,MR09,Medan Tuanku,False
+MR10: Chow Kit,MR10,Chow Kit,False
+MR11: Titiwangsa,MR11,Titiwangsa,False
+PYL03: Kampung Selamat,PYL03,Kampung Selamat,False
+PYL04: Sungai Buloh,PYL04,Sungai Buloh,False
+PYL05: Damansara Damai,PYL05,Damansara Damai,False
+PYL06: Sri Damansara Barat,PYL06,Sri Damansara Barat,False
+PYL07: Sri Damansara Sentral,PYL07,Sri Damansara Sentral,False
+PYL08: Sri Damansara Timur,PYL08,Sri Damansara Timur,False
+PYL09: Metro Prima,PYL09,Metro Prima,False
+PYL10: Kepong Baru,PYL10,Kepong Baru,False
+PYL11: Jinjang,PYL11,Jinjang,False
+PYL12: Sri Delima,PYL12,Sri Delima,False
+PYL13: Kampung Batu,PYL13,Kampung Batu,False
+PYL14: Kentomen,PYL14,Kentomen,False
+PYL15: Jalan Ipoh,PYL15,Jalan Ipoh,False
+PYL16: Sentul Barat,PYL16,Sentul Barat,False
+PYL17: Titiwangsa,PYL17,Titiwangsa,False
+PYL18: Hospital Kuala Lumpur,PYL18,Hospital Kuala Lumpur,False
+PYL19: Raja Uda,PYL19,Raja Uda,False
+PYL20: Ampang Park,PYL20,Ampang Park,False
+PYL21: Persiaran KLCC,PYL21,Persiaran KLCC,False
+PYL22: Conlay,PYL22,Conlay,False
+PYL24: Chan Sow Lin,PYL24,Chan Sow Lin,False
+PYL27: Kuchai,PYL27,Kuchai,False
+PYL28: Taman Naga Emas,PYL28,Taman Naga Emas,False
+PYL29: Sungai Besi,PYL29,Sungai Besi,False
+PYL31: Serdang Raya Utara,PYL31,Serdang Raya Utara,False
+PYL32: Serdang Raya Selatan,PYL32,Serdang Raya Selatan,False
+PYL33: Serdang Jaya,PYL33,Serdang Jaya,False
+PYL34: UPM,PYL34,UPM,False
+PYL36: Taman Equine,PYL36,Taman Equine,False
+PYL37: Putra Permai,PYL37,Putra Permai,False
+PYL38: 16 Sierra,PYL38,16 Sierra,False
+PYL39: Cyberjaya Utara,PYL39,Cyberjaya Utara,False
+PYL40: Cyberjaya City Centre,PYL40,Cyberjaya City Centre,False
+PYL41: Putrajaya Sentral,PYL41,Putrajaya Sentral,False
+SA01: Bandar Utama,SA01,Bandar Utama,False
+SA02: Kayu Ara,SA02,Kayu Ara,False
+SA03: Bandar Utama 11,SA03,Bandar Utama 11,False
+SA05: Damansara Idaman,SA05,Damansara Idaman,False
+SA06: Subang,SA06,Subang,False
+SA07: Glenmarie 2,SA07,Glenmarie 2,False
+SA09: Kerjaya,SA09,Kerjaya,False
+SA10: Stadium Shah Alam,SA10,Stadium Shah Alam,False
+SA12: Dato' Menteri - SA Sentral,SA12,Dato' Menteri - SA Sentral,False
+SA14: UiTM Shah Alam,SA14,UiTM Shah Alam,False
+SA15: Seksyen 7,SA15,Seksyen 7,False
+SA17: Bandar Baru Klang,SA17,Bandar Baru Klang,False
+SA18: Pasar Klang,SA18,Pasar Klang,False
+SA19: Jalan Meru,SA19,Jalan Meru,False
+SA20: Jambatan Kota,SA20,Jambatan Kota,False
+SA21: Taman Selatan,SA21,Taman Selatan,False
+SA22: Seri Andalas,SA22,Seri Andalas,False
+SA23: Klang Jaya,SA23,Klang Jaya,False
+SA24: Bandar Bukit Tinggi,SA24,Bandar Bukit Tinggi,False
+SA26: Johan Setia,SA26,Johan Setia,False
+SP12: Cheras,SP12,Cheras,False
+SP13: Salak Selatan,SP13,Salak Selatan,False
+SP14: Bandar Tun Razak,SP14,Bandar Tun Razak,False
+SP15: Bandar Tasik Selatan,SP15,Bandar Tasik Selatan,False
+SP16: Sungai Besi,SP16,Sungai Besi,False
+SP17: Bukit Jalil,SP17,Bukit Jalil,False
+SP18: Sri Petaling,SP18,Sri Petaling,False
+SP19: Awan Besar,SP19,Awan Besar,False
+SP20: Muhibbah,SP20,Muhibbah,False
+SP21: Alam Sutera,SP21,Alam Sutera,False
+SP22: Kinrara,SP22,Kinrara,False
+SP24: IOI Puchong Jaya,SP24,IOI Puchong Jaya,False
+SP25: Pusat Bandar Puchong,SP25,Pusat Bandar Puchong,False
+SP26: Taman Perindustrian Puchong,SP26,Taman Perindustrian Puchong,False
+SP27: Bandar Puteri,SP27,Bandar Puteri,False
+SP28: Puchong Perdana,SP28,Puchong Perdana,False
+SP29: Puchong Prima,SP29,Puchong Prima,False
+SP31: Putra Heights,SP31,Putra Heights,False

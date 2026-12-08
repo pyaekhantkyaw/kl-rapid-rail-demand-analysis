@@ -1,0 +1,17 @@
+metric,value
+raw_rows,5900700.0
+detail_rows,5798700.0
+aggregate_rows,102000.0
+quarantine_rows,0.0
+raw_days,340.0
+missing_detail_days,0.0
+detail_passengers,206840877.0
+same_station_rows,45560.0
+zero_rows,991373.0
+summary_comparisons,102000.0
+summary_discrepancies,0.0
+gtfs_rows,187.0
+coordinate_repeats,11.0
+id_match_pct,58.434
+station_reviews,77.0
+unusual_days,35.0

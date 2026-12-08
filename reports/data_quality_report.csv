@@ -1,0 +1,22 @@
+check,flagged,assessed,flagged_pct,status
+OD missing date,0,5900700,0.0,PASS
+OD missing origin,0,5900700,0.0,PASS
+OD missing destination,0,5900700,0.0,PASS
+OD missing ridership,0,5900700,0.0,PASS
+GTFS missing stop_id,0,187,0.0,PASS
+GTFS missing stop_name,0,187,0.0,PASS
+GTFS missing stop_lat,0,187,0.0,PASS
+GTFS missing stop_lon,0,187,0.0,PASS
+Exact duplicates,0,5900700,0.0,PASS
+Repeated daily pair,0,5900700,0.0,PASS
+Missing or invalid date,0,5900700,0.0,PASS
+Missing or invalid passenger count,0,5900700,0.0,PASS
+Same origin and destination,45560,5900700,0.7721117833477384,REVIEW
+Missing calendar days,0,340,0.0,PASS
+Unusual daily totals,35,340,10.294117647058824,REVIEW
+Repeated stop ID,0,187,0.0,PASS
+Missing or impossible coordinates,0,187,0.0,PASS
+Outside local screening area,0,187,0.0,PASS
+Repeated coordinate pair,11,187,5.882352941176471,REVIEW
+Stations unmatched,167,167,100.0,REVIEW
+Stations ambiguous,0,167,0.0,PASS

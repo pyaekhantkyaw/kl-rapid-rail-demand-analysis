@@ -84,7 +84,7 @@ During schema inspection in `01_data_acquisition.ipynb`, several structural cons
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/kl-rapid-rail-demand-analysis.git
+   git clone https://github.com/pyaekhantkyaw/kl-rapid-rail-demand-analysis.git
    cd kl-rapid-rail-demand-analysis
    ```
 

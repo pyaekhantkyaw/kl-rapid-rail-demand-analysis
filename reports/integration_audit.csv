@@ -1,0 +1,15 @@
+metric,value
+rows_before,5798700.0
+rows_after,5798700.0
+days,340.0
+journeys_before,206840877.0
+journeys_after,206840877.0
+source_ids,166.0
+accepted_ids,166.0
+unresolved_ids,0.0
+id_coverage_pct,100.0
+fully_mapped_rows,5798700.0
+row_coverage_pct,100.0
+mapped_journeys,206840877.0
+unmapped_journeys,0.0
+weighted_coverage_pct,100.0

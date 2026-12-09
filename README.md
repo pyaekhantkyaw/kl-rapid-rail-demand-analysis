@@ -79,6 +79,25 @@ During schema inspection in `01_data_acquisition.ipynb`, several structural cons
 * **Interchange Multiplicity:** Interchange stations appear multiple times in `stops.txt` (once per intersecting `route_id`), requiring deduplication or route-level mapping during geospatial joins.
 
 ---
+## Validation and Cleaning Results (Phase 2)
+
+Summary of dataset integrity and row counts before and after preprocessing:
+
+| Metric | Before Cleaning | After Cleaning |
+| :--- | ---: | ---: |
+| Ridership records | 5,900,700 | 5,798,700 |
+| Aggregate records included | 102,000 | 0 |
+| Quarantined records | — | 0 |
+| Observed days | 340 | 340 |
+| Missing days | 0 | 0 |
+| Daily record count | 17,355 | 17,055 |
+| Same-station records | 45,560 | 45,560 |
+| Zero-demand records | Unassessed | 991,373 |
+| Unusual days | 35 | 35 |
+| GTFS records | 187 | 187 |
+| Station ID matching | 0% | 58.43% |
+| Aggregate discrepancies | Unknown | 0 |
+| Unaccounted records | — | 0 |
 
 ## Getting Started
 

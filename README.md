@@ -99,6 +99,14 @@ Summary of dataset integrity and row counts before and after preprocessing:
 | Aggregate discrepancies | Unknown | 0 |
 | Unaccounted records | — | 0 |
 
+### Key Discovery: Resolving 3x Ridership Triple-Counting
+
+> **Impact:** Identified and resolved a **300% (3x) inflation** in raw daily passenger totals across a 5.9M-record transit dataset by isolating `102,000` embedded aggregate summary rows (`A0: All Stations`) and reconciling them against station-level records with **zero discrepancies**.
+
+#### Root Cause
+The raw dataset mixes granular station-to-station trips with pre-calculated origin and destination totals in the same table. Summing raw rows directly counts every passenger three times:
+
+---
 ## Getting Started
 
 1. **Clone the repository:**

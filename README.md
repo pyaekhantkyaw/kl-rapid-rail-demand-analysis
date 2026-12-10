@@ -53,6 +53,8 @@ kl-rapid-rail-demand-analysis/
 │   └── 01_data_acquisition.ipynb   # Automated ingestion, schema inspection, checksums & verification
 │   ├── 02_data_validation.ipynb    # Schema checks, completeness audits, outlier & ID gap profiling
 │   └── 03_data_cleaning.ipynb      # Label parsing, A0 rollup reconciliation, flagging & interim export
+│   ├── 04_data_integration.ipynb   # Station ID resolution, GTFS enrichment & reconciliation audit
+│   └── 05_eda.ipynb                # Temporal dynamics, station/corridor concentration & daily baselines
 ├── DATA_SOURCES.md                 # Detailed documentation of data schemas and endpoints
 ├── README.md                       # Project documentation
 └── requirements.txt                # Python dependencies
@@ -65,7 +67,7 @@ kl-rapid-rail-demand-analysis/
 - [x] **Phase 1: Foundation & Acquisition (`00_project_setup.ipynb`, `01_data_acquisition.ipynb`)** – Defined project objectives, research questions, and environment dependencies; built an atomic, stream-based ingestion pipeline to fetch `rapidrail_2026_daily.parquet` (5,900,700 rows) and Prasarana GTFS Static data, verified archive integrity, and logged SHA-256 checksums to `acquisition_metadata.json`.
 - [x] **Phase 2: Data Quality & Preparation (`02_data_validation.ipynb`, `03_data_cleaning.ipynb`)** – Audited schema integrity across 340 days (`2026-01-01` to `2026-12-06`), separated `102,000` `A0: All Stations` summary rollups (`0` discrepancies) into `ridership_aggregates.parquet`, retained `5,798,700` clean OD records (`206,840,877` passengers) with behavioral flags (`is_same_station`, `is_zero_demand`, `is_shared_coordinate`), and exported interim Parquet datasets and audit scorecards.
 - [x] **Phase 3: Data Integration (`04_data_integration.ipynb`)** – Resolved station ID and naming discrepancies (`58.43%` $\rightarrow$ `100.00%` across all `166` station IDs) via regex normalization and verified overrides, constructed a `1:1` master station lookup (`station_mapping.parquet`), and enriched both origin and destination endpoints (`ridership_integrated.parquet`) with `100%` row and passenger preservation.
-- [ ] **Phase 4: Data Analysis (`05`–`06` Notebooks)** – Conduct exploratory data analysis (EDA) on temporal demand trends, top OD corridors, and interactive geospatial mapping with `GeoPandas` and `Folium`.
+- [~] **Phase 4: Data Analysis (`05`–`06` Notebooks)** – Conduct exploratory data analysis (EDA) on temporal demand trends, top OD corridors, and interactive geospatial mapping with `GeoPandas` and `Folium`.
 - [ ] **Phase 5: Data Science (`07`–`09` Notebooks)** – Engineer temporal, holiday, and lag features; train, tune, and evaluate station- and network-level ridership forecasting models using `scikit-learn`.
 - [ ] **Phase 6: Business Intelligence (`powerbi/`)** – Build an interactive Power BI executive dashboard for station, line, and corridor demand exploration.
 - [ ] **Phase 7: Communication (`reports/` & `README.md`)** – Consolidate final analytical findings, model evaluation summaries, and executive documentation.
@@ -131,6 +133,34 @@ In `04_data_integration.ipynb`, cleaned origin-destination ridership records (`5
 - **Standardised Regex Matching (`67` stations — `40.36%`):** Automated leading-zero normalization (`AG01` $\rightarrow$ `AG1`) and `PYL` $\rightarrow$ `PY` prefix standardization (`PYL01` $\rightarrow$ `PY1`), lifting automated matching to **93.98% (`156 / 166`)** with zero ID collisions.
 - **Documented Manual Review (`10` stations — `6.02%`):** Explicit, collision-checked overrides in `station_mapping.parquet` resolving naming abbreviations (`KG10` TTDI), spelling variants (`KG29` Hussein), corporate sponsorship suffixes (`AG06`, `KJ11`, `KJ15`, `KJ16`, `KJ27`, `SA15`, `SP22`), and the `KG18` $\rightarrow$ `KG18A` (Bukit Bintang) GTFS code suffix.
 
+---
+## Key Exploratory Data Analysis Outcomes (Phase 4 — Notebook 05)
+
+In `05_exploratory_analysis.ipynb`, the integrated Rapid Rail dataset (`5,798,700` OD records; `206,840,877` recorded passenger journeys across `340` calendar days from `01 Jan 2026` to `06 Dec 2026`) was analyzed across temporal, station-level, and corridor dimensions. All seven independent aggregation views reconciled to **100.00% (`206,840,877` journeys)** with zero accounting discrepancies, producing `16` analytical figures and modeling-ready Parquet/CSV summaries for spatial analysis (Notebook 06) and forecasting (Phase 5).
+
+### Network Demand & Structural Scorecard
+
+| Metric | Result | Analytical Context |
+| :--- | ---: | :--- |
+| **Total Recorded Journeys** | 206,840,877 | Reconciled across all 7 aggregation views (`340` days) |
+| **Mean / Median Daily Demand** | 608,356 / 667,632 | Median exceeds mean by `59,276` due to weekend/trough pull |
+| **Peak / Trough Daily Demand** | 805,763 / 304,523 | `5 Nov 2026` vs. `22 Feb 2026` (`2.65×` peak-to-trough ratio) |
+| **Highest-Volume Month** | November (655,449/day) | Highest monthly daily average across observed calendar |
+| **Weekday vs. Weekend Mean** | 668,763 vs. 459,187 | `-209,576` journeys (`-31.3%` on weekends; `Friday` peaks) |
+| **Flagged Unusual Days** | 35 / 340 (10.29%) | `29` low-demand (`82.9%`) and `6` high-demand (`17.1%`), all retained |
+| **Leading Station ID** | Bukit Bintang (`KG18`) | `18,506,869` total endpoint activity (`origin + destination`) |
+| **Endpoint Concentration (`80%`)** | 73 / 166 IDs (43.98%) | Top `10` IDs = `27.0%`; `30` IDs = `50%` (broader than `80/20`) |
+| **Same-Station Tap-In/Out** | 6,102,613 (2.95%) | Separated from `200,738,264` inter-station point-to-point trips |
+| **Busiest Two-Way Corridor** | Ampang Park ↔ KLCC | `1,484,994` combined journeys (`~7.5%` directional imbalance) |
+| **Lag-1 vs. Lag-7 Correlation** | 0.40 vs. 0.69 | Strong 7-day weekly periodicity (`Pearson r`) |
+
+### Core Analytical Findings
+
+- **Bimodal Workday vs. Weekend Regime (`-31.3%` Weekend Drop):** Daily ridership splits into two distinct operating regimes—workdays (`Mon–Fri`) average `668,763` journeys (peaking on `Friday`), whereas weekends (`Sat–Sun`) drop by `209,576` journeys to `459,187`. This bimodal structure explains why the overall daily median (`667,632`) sits `59,276` journeys above the daily mean (`608,356`), and motivates differentiated weekday/weekend service and maintenance scheduling (pending hourly capacity verification).
+- **Weekday-Specific Outlier Retention (`35` Flagged Dates):** Applying weekday-specific Tukey fences (`Q1 − 1.5·IQR` to `Q3 + 1.5·IQR`) flagged `35` unusual dates (`29` downward troughs spanning `82.9%` of anomalies, plus `6` upward surges). Retaining all `35` records preserves true demand shocks—such as the `304,523` trough on `22 Feb 2026` and the `805,763` peak on `5 Nov 2026`—while flagging them for verified holiday/disruption calendar reconciliation.
+- **Broad Multi-Hub Concentration (`43.98%` of IDs for `80%` of Activity):** While `Bukit Bintang [KG18]` leads individual service-line endpoints (`18,506,869` endpoints), the top `10` station IDs capture `27.0%` of total activity, `30` IDs reach `50%`, and `73` of `166` IDs (`43.98%`) are required to reach `80%`. Because multi-line interchange complexes currently appear as separate line-coded IDs, Notebook 06 will evaluate spatial concentration after physical station grouping.
+- **High-Volume Short-Hop Corridors & Directional Asymmetry:** Excluding same-station tap-ins/outs (`6,102,613` journeys; `2.95%`), the busiest directed flow is `KLCC [KJ10] → Ampang Park [KJ09]` (`798,322` journeys) versus `686,672` in reverse—forming the top two-way corridor among `6,631` fully observed pairs (`1,484,994` combined journeys; `111,650`-journey or `~7.5%` directional imbalance) for geospatial inspection in Notebook 06.
+- **Strong Weekly Seasonality for Forecasting (`Lag-7 r = 0.69`):** Autocorrelation across lags `1–28` shows substantially stronger persistence at whole-week intervals (`Pearson r = 0.69` at `lag 7`) than consecutive days (`r = 0.40` at `lag 1`), establishing a 7-day seasonal naive benchmark for Phase 5 demand modeling.
 ---
 ## Getting Started
 

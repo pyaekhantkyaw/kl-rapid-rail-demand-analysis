@@ -1,0 +1,21 @@
+pair,origin_id,destination_id,journeys,days,same_id
+KLCC [KJ10] → Ampang Park [KJ09],KJ10,KJ09,798322,340,False
+Tun Razak Exchange [KG20] → Bukit Bintang [KG18],KG20,KG18,718698,340,False
+Ampang Park [KJ09] → KLCC [KJ10],KJ09,KJ10,686672,340,False
+Bukit Bintang [KG18] → Maluri [KG22],KG18,KG22,684126,340,False
+Maluri [KG22] → Bukit Bintang [KG18],KG22,KG18,678032,340,False
+Bukit Bintang [KG18] → Tun Razak Exchange [KG20],KG18,KG20,655431,340,False
+Ampang Park [KJ09] → Wangsa Maju [KJ03],KJ09,KJ03,613006,340,False
+KL Sentral [KJ15] → KLCC [KJ10],KJ15,KJ10,567070,340,False
+Wangsa Maju [KJ03] → Ampang Park [KJ09],KJ03,KJ09,551354,340,False
+KL Sentral [KJ15] → Bank Rakyat Bangsar [KJ16],KJ15,KJ16,537868,340,False
+KLCC [KJ10] → KL Sentral [KJ15],KJ10,KJ15,524513,340,False
+Bank Rakyat Bangsar [KJ16] → KL Sentral [KJ15],KJ16,KJ15,519811,340,False
+Abdullah Hukum [KJ17] → KL Sentral [KJ15],KJ17,KJ15,495386,340,False
+KL Sentral [MR01] → Bukit Bintang [MR06],MR01,MR06,485637,340,False
+Bukit Nanas [MR08] → Bukit Bintang [MR06],MR08,MR06,482419,340,False
+KL Sentral [KJ15] → Abdullah Hukum [KJ17],KJ15,KJ17,476272,340,False
+Bukit Bintang [KG18] → Cochrane [KG21],KG18,KG21,467534,340,False
+Bukit Bintang [MR06] → Bukit Nanas [MR08],MR06,MR08,450440,340,False
+Tun Razak Exchange [KG20] → Maluri [KG22],KG20,KG22,439460,340,False
+Maluri [KG22] → Tun Razak Exchange [KG20],KG22,KG20,431130,340,False

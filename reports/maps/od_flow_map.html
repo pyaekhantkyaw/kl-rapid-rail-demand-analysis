@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leading two-way rail connections</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    body {
+      margin: 0;
+      font: 16px system-ui, sans-serif;
+      color: #18354a;
+      background: #fafafa;
+    }
+    header {
+      padding: 12px 5%;
+      border-bottom: 1px solid #cbdad9;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    p {
+      margin: 5px 0 0;
+      font-size: 14px;
+    }
+    #map {
+      height: 76vh;
+    }
+    footer {
+      padding: 8px 5%;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Leading two-way rail connections</h1>
+    <p>20 comparable corridors cover 9.2% of network journeys. Thicker lines indicate more journeys.</p>
+  </header>
+
+  <div id="map" aria-label="Interactive rail demand map"></div>
+
+  <footer>
+    01 Jan 2026 -  06 Dec 2026 · Rapid Rail daily origin–destination records and Prasarana station coordinates
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const data = {"features": [{"path": [[3.158935, 101.713287], [3.159894, 101.719017]], "width": 9.0, "info": "\u003cstrong>KLCC \u2194 Ampang Park\u003c/strong>\u003cbr>KLCC \u2192 Ampang Park: 798,322\u003cbr>Ampang Park \u2192 KLCC: 686,672\u003cbr>Combined journeys: 1,484,994"}, {"path": [[3.142403, 101.720156], [3.146503, 101.710947]], "width": 8.402745061596208, "info": "\u003cstrong>Tun Razak Exchange \u2194 Bukit Bintang\u003c/strong>\u003cbr>Tun Razak Exchange \u2192 Bukit Bintang: 718,698\u003cbr>Bukit Bintang \u2192 Tun Razak Exchange: 655,431\u003cbr>Combined journeys: 1,374,129"}, {"path": [[3.123623, 101.727809], [3.146503, 101.710947]], "width": 8.33825456533831, "info": "\u003cstrong>Maluri \u2194 Bukit Bintang\u003c/strong>\u003cbr>Maluri \u2192 Bukit Bintang: 678,032\u003cbr>Bukit Bintang \u2192 Maluri: 684,126\u003cbr>Combined journeys: 1,362,158"}, {"path": [[3.159894, 101.719017], [3.205751, 101.731796]], "width": 7.272671808774985, "info": "\u003cstrong>Ampang Park \u2194 Wangsa Maju\u003c/strong>\u003cbr>Ampang Park \u2192 Wangsa Maju: 613,006\u003cbr>Wangsa Maju \u2192 Ampang Park: 551,354\u003cbr>Combined journeys: 1,164,360"}, {"path": [[3.13442, 101.68625], [3.158935, 101.713287]], "width": 6.8806055782043565, "info": "\u003cstrong>KL Sentral \u2194 KLCC\u003c/strong>\u003cbr>KL Sentral \u2192 KLCC: 567,070\u003cbr>KLCC \u2192 KL Sentral: 524,513\u003cbr>Combined journeys: 1,091,583"}, {"path": [[3.127588, 101.679062], [3.13442, 101.68625]], "width": 6.697957028782608, "info": "\u003cstrong>Bank Rakyat Bangsar \u2194 KL Sentral\u003c/strong>\u003cbr>Bank Rakyat Bangsar \u2192 KL Sentral: 519,811\u003cbr>KL Sentral \u2192 Bank Rakyat Bangsar: 537,868\u003cbr>Combined journeys: 1,057,679"}, {"path": [[3.118735, 101.672897], [3.13442, 101.68625]], "width": 6.23454236178732, "info": "\u003cstrong>Abdullah Hukum \u2194 KL Sentral\u003c/strong>\u003cbr>Abdullah Hukum \u2192 KL Sentral: 495,386\u003cbr>KL Sentral \u2192 Abdullah Hukum: 476,272\u003cbr>Combined journeys: 971,658"}, {"path": [[3.146022, 101.7115], [3.156214, 101.704809]], "width": 6.02552333544782, "info": "\u003cstrong>Bukit Bintang \u2194 Bukit Nanas\u003c/strong>\u003cbr>Bukit Bintang \u2192 Bukit Nanas: 450,440\u003cbr>Bukit Nanas \u2192 Bukit Bintang: 482,419\u003cbr>Combined journeys: 932,859"}, {"path": [[3.132852, 101.687817], [3.146022, 101.7115]], "width": 5.929350556298544, "info": "\u003cstrong>KL Sentral \u2194 Bukit Bintang\u003c/strong>\u003cbr>KL Sentral \u2192 Bukit Bintang: 485,637\u003cbr>Bukit Bintang \u2192 KL Sentral: 429,370\u003cbr>Combined journeys: 915,007"}, {"path": [[3.132829, 101.722962], [3.146503, 101.710947]], "width": 5.804743992231619, "info": "\u003cstrong>Cochrane \u2194 Bukit Bintang\u003c/strong>\u003cbr>Cochrane \u2192 Bukit Bintang: 424,343\u003cbr>Bukit Bintang \u2192 Cochrane: 467,534\u003cbr>Combined journeys: 891,877"}, {"path": [[3.123623, 101.727809], [3.142403, 101.720156]], "width": 5.690066087809109, "info": "\u003cstrong>Maluri \u2194 Tun Razak Exchange\u003c/strong>\u003cbr>Maluri \u2192 Tun Razak Exchange: 431,130\u003cbr>Tun Razak Exchange \u2192 Maluri: 439,460\u003cbr>Combined journeys: 870,590"}, {"path": [[3.132829, 101.722962], [3.142403, 101.720156]], "width": 5.455301502901695, "info": "\u003cstrong>Cochrane \u2194 Tun Razak Exchange\u003c/strong>\u003cbr>Cochrane \u2192 Tun Razak Exchange: 396,614\u003cbr>Tun Razak Exchange \u2192 Cochrane: 430,398\u003cbr>Combined journeys: 827,012"}, {"path": [[3.142439, 101.69531], [3.146503, 101.710947]], "width": 5.3531866122018, "info": "\u003cstrong>Pasar Seni \u2194 Bukit Bintang\u003c/strong>\u003cbr>Pasar Seni \u2192 Bukit Bintang: 398,817\u003cbr>Bukit Bintang \u2192 Pasar Seni: 409,240\u003cbr>Combined journeys: 808,057"}, {"path": [[3.158935, 101.713287], [3.205751, 101.731796]], "width": 5.231650767612529, "info": "\u003cstrong>KLCC \u2194 Wangsa Maju\u003c/strong>\u003cbr>KLCC \u2192 Wangsa Maju: 411,613\u003cbr>Wangsa Maju \u2192 KLCC: 373,884\u003cbr>Combined journeys: 785,497"}, {"path": [[3.146022, 101.7115], [3.167358, 101.698379]], "width": 5.190777875196802, "info": "\u003cstrong>Bukit Bintang \u2194 Chow Kit\u003c/strong>\u003cbr>Bukit Bintang \u2192 Chow Kit: 376,308\u003cbr>Chow Kit \u2192 Bukit Bintang: 401,602\u003cbr>Combined journeys: 777,910"}, {"path": [[3.14283, 101.70945], [3.146022, 101.7115]], "width": 5.183828352168426, "info": "\u003cstrong>Imbi \u2194 Bukit Bintang\u003c/strong>\u003cbr>Imbi \u2192 Bukit Bintang: 415,371\u003cbr>Bukit Bintang \u2192 Imbi: 361,249\u003cbr>Combined journeys: 776,620"}, {"path": [[3.13442, 101.68625], [3.142439, 101.69531]], "width": 5.091081849488954, "info": "\u003cstrong>KL Sentral \u2194 Pasar Seni\u003c/strong>\u003cbr>KL Sentral \u2192 Pasar Seni: 377,453\u003cbr>Pasar Seni \u2192 KL Sentral: 381,951\u003cbr>Combined journeys: 759,404"}, {"path": [[3.146022, 101.7115], [3.15935, 101.69888]], "width": 4.980293523071474, "info": "\u003cstrong>Bukit Bintang \u2194 Medan Tuanku\u003c/strong>\u003cbr>Bukit Bintang \u2192 Medan Tuanku: 357,249\u003cbr>Medan Tuanku \u2192 Bukit Bintang: 381,590\u003cbr>Combined journeys: 738,839"}, {"path": [[3.142293265, 101.6955642], [3.146503, 101.710947]], "width": 4.843495663955545, "info": "\u003cstrong>Pasar Seni \u2194 Bukit Bintang\u003c/strong>\u003cbr>Pasar Seni \u2192 Bukit Bintang: 414,017\u003cbr>Bukit Bintang \u2192 Pasar Seni: 299,429\u003cbr>Combined journeys: 713,446"}, {"path": [[3.114616, 101.661639], [3.13442, 101.68625]], "width": 4.773073830601335, "info": "\u003cstrong>Universiti \u2194 KL Sentral\u003c/strong>\u003cbr>Universiti \u2192 KL Sentral: 334,132\u003cbr>KL Sentral \u2192 Universiti: 366,242\u003cbr>Combined journeys: 700,374"}], "bounds": [[3.146503, 101.710947], [3.158935, 101.713287], [3.142403, 101.720156], [3.13442, 101.68625], [3.123623, 101.727809], [3.118735, 101.672897], [3.159894, 101.719017], [3.142439, 101.69531], [3.14671, 101.618599], [3.137317, 101.687336], [3.146022, 101.7115], [3.14927, 101.696377], [3.132829, 101.722962], [3.205751, 101.731796], [3.127588, 101.679062], [2.982778, 101.790278], [3.142293265, 101.6955642], [3.090989, 101.740453], [3.114616, 101.661639], [3.14948, 101.593925], [3.094732, 101.590622], [3.132852, 101.687817], [3.115506, 101.668572], [3.140511, 101.706029], [3.155567, 101.694485], [3.149714, 101.696815], [3.155301, 101.609077], [3.076058, 101.711107], [3.166333, 101.693586], [3.134879, 101.711957], [3.150977, 101.665497], [3.219558, 101.72197], [3.079172, 101.74522], [3.13613, 101.630539], [3.14283, 101.70945], [3.199176, 101.73747], [3.143444, 101.662857], [3.08466, 101.588127], [3.104343, 101.637695], [3.150134, 101.57869], [3.108643, 101.586372], [3.150318, 101.760049], [3.071578, 101.763552], [3.075972, 101.585983], [3.150878, 101.710432], [3.231793, 101.724427], [3.206429, 101.581779], [3.156942, 101.701975], [3.185897, 101.695217], [3.156214, 101.704809], [3.102201, 101.706179], [3.144049, 101.702105], [3.104086, 101.645248], [3.058196, 101.692125], [3.167358, 101.698379], [3.138324, 101.752979], [3.17576, 101.73584], [3.15935, 101.69888], [3.141969, 101.70205], [3.129864, 101.642471], [3.048223, 101.775109], [3.104505, 101.732186], [3.167204, 101.735344], [3.12329, 101.727283], [3.140012, 101.705984], [3.112094, 101.591034], [3.170112, 101.564651], [3.130141, 101.739122], [3.173497, 101.695367], [3.048101, 101.62095], [2.996016, 101.575521], [3.161386, 101.706608], [2.999808, 101.596692], [3.000948, 101.783857], [3.112547, 101.729371], [2.994514, 101.786338], [3.062131, 101.670555], [3.041339, 101.773383], [3.050506, 101.644294], [3.033194, 101.616057], [3.134581, 101.746509], [3.140575, 101.756677], [3.16225, 101.71781], [3.026413, 101.771072], [3.178484, 101.695542], [3.112497, 101.6043], [3.104716, 101.623192], [3.11079, 101.612856], [3.095278, 101.588611], [3.062273, 101.772899], [3.112609, 101.714178], [3.04815, 101.590233], [3.15712, 101.71834], [3.054956, 101.592194], [3.144722, 101.618611], [3.176146, 101.572052], [3.062229, 101.662552], [3.164406, 101.724489], [3.161245, 101.694109], [3.13132, 101.69085], [3.007913, 101.605021], [3.128105, 101.715637], [3.173192, 101.696022], [3.089576, 101.712466], [3.017111, 101.612855], [3.120973, 101.717922], [3.197266, 101.578499], [3.138743, 101.699268], [2.9313, 101.6715], [3.0547, 101.656468], [3.023151, 101.572029], [3.16509, 101.73184], [3.029881, 101.581711], [3.035062, 101.588348], [3.089546, 101.694124], [3.022814, 101.613514], [3.061445, 101.687074], [3.214438, 101.639402], [3.199892, 101.592623], [3.067182, 101.585945], [3.17405, 101.70239], [3.15145, 101.71801], [3.179369, 101.684742], [3.063737, 101.7084], [2.98942, 101.67244], [3.205521, 101.675473], [3.211663, 101.648193], [3.041674, 101.704928], [3.008489, 101.705396], [3.067222, 101.486667], [3.063842, 101.708062], [3.209544, 101.655829], [3.16794, 101.71017], [3.079722, 101.548889], [3.077688, 101.699867], [3.198197, 101.608302], [2.95, 101.6573], [3.12839, 101.71663], [3.19563, 101.6797], [3.207832, 101.628716], [3.009421, 101.572281], [3.067778, 101.450833], [2.98339, 101.66099], [2.993056, 101.445833], [3.207108, 101.665749], [3.047222, 101.4475], [2.976111, 101.459167], [3.069722, 101.521111], [3.028463, 101.707514], [2.9384, 101.6659], [3.082222, 101.561944], [3.015833, 101.440556], [3.198815, 101.621396], [3.0216, 101.709], [3.17408, 101.69581], [3.189319, 101.681145], [3.0625, 101.501111], [3.134722, 101.616667], [3.0625, 101.465556], [2.964974, 101.654812], [3.106111, 101.591111], [3.122778, 101.594167], [3.005278, 101.441667], [3.026667, 101.442222], [3.133333, 101.604444], [3.058889, 101.451944]]};
+
+    // Initialize map and frame all station coordinates
+    const map = L.map('map').fitBounds(data.bounds, { padding: [18, 18], maxZoom: 14 });
+
+    // Load OpenStreetMap street tiles 
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+    }).addTo(map);
+
+    // Render either a corridor line (if f.path exists) or a station circle marker
+    for (const f of data.features) {
+      const layer = f.path
+        ? L.polyline(f.path, { color: '#156c85', weight: f.width, opacity: 0.8 })
+        : L.circleMarker(f.xy, { radius: f.radius, color: f.color, weight: 1, fillOpacity: 0.7 });
+
+      layer.bindPopup(f.info).addTo(map);
+    }
+  </script>
+</body>
+</html>

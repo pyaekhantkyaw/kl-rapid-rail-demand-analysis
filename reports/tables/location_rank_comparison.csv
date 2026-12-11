@@ -1,0 +1,167 @@
+rank,station_id,station_id_endpoints,location,location_endpoints
+1,Bukit Bintang [KG18] ,18506869.0,Bukit Bintang,18506869.0
+2,KLCC [KJ10] ,14149781.0,KLCC,14149781.0
+3,Tun Razak Exchange [KG20] ,13447762.0,Tun Razak Exchange,13447762.0
+4,KL Sentral [KJ15] ,13386922.0,KL Sentral,13386922.0
+5,Maluri [KG22] ,9822472.0,Maluri,9822472.0
+6,Abdullah Hukum [KJ17] ,9318972.0,Abdullah Hukum,9318972.0
+7,Ampang Park [KJ09] ,8928294.0,Ampang Park,8928294.0
+8,Pasar Seni [KJ14] ,8733658.0,Pasar Seni,8733658.0
+9,Bandar Utama [KG09] ,7855195.0,Bandar Utama,7855195.0
+10,Muzium Negara [KG15] ,7523591.0,Muzium Negara,7523591.0
+11,Bukit Bintang [MR06] ,7177216.0,Bukit Bintang,7177216.0
+12,Masjid Jamek [AG07] ,6810896.0,Masjid Jamek,6810896.0
+13,Cochrane [KG21] ,6805254.0,Cochrane,6805254.0
+14,Wangsa Maju [KJ03] ,5745870.0,Wangsa Maju,5745870.0
+15,Bank Rakyat Bangsar [KJ16] ,5607582.0,Bank Rakyat Bangsar,5607582.0
+16,Kajang [KG35] ,5080041.0,Kajang,5080041.0
+17,Pasar Seni [KG16] ,4904334.0,Pasar Seni,4904334.0
+18,Taman Mutiara [KG25] ,4755528.0,Taman Mutiara,4755528.0
+19,Universiti [KJ19] ,4705014.0,Universiti,4705014.0
+20,Surian [KG07] ,4592583.0,Surian,4592583.0
+21,Cgc Glenmarie [KJ27] ,4541461.0,Cgc Glenmarie,4541461.0
+22,KL Sentral [MR01] ,4517844.0,KL Sentral,4517844.0
+23,Kerinchi [KJ18] ,4457623.0,Kerinchi,4457623.0
+24,Hang Tuah [MR04] ,4387953.0,Hang Tuah,4387953.0
+25,Bandaraya [AG06] ,4367173.0,Bandaraya,4367173.0
+26,Masjid Jamek [KJ13] ,4367066.0,Masjid Jamek,4367066.0
+27,Mutiara Damansara [KG08] ,4273338.0,Mutiara Damansara,4273338.0
+28,Bandar Tasik Selatan [SP15] ,3852988.0,Bandar Tasik Selatan,3852988.0
+29,PWTC [AG04] ,3821731.0,PWTC,3821731.0
+30,Pudu [AG10] ,3800629.0,Pudu,3800629.0
+31,Semantan [KG14] ,3678830.0,Semantan,3678830.0
+32,Taman Melati [KJ02] ,3634342.0,Taman Melati,3634342.0
+33,Taman Connaught [KG26] ,3620147.0,Taman Connaught,3620147.0
+34,TTDI [KG10] ,3596963.0,TTDI,3596963.0
+35,Imbi [MR05] ,3586481.0,Imbi,3586481.0
+36,Sri Rampai [KJ04] ,3456972.0,Sri Rampai,3456972.0
+37,Pusat Bandar Damansara [KG13] ,3438920.0,Pusat Bandar Damansara,3438920.0
+38,Subang Jaya [KJ28] ,3392310.0,Subang Jaya,3392310.0
+39,Asia Jaya [KJ21] ,3367444.0,Asia Jaya,3367444.0
+40,Kota Damansara [KG06] ,3261312.0,Kota Damansara,3261312.0
+41,Ara Damansara [KJ26] ,3104067.0,Ara Damansara,3104067.0
+42,Ampang [AG18] ,3045712.0,Ampang,3045712.0
+43,Taman Suntex [KG27] ,3039755.0,Taman Suntex,3039755.0
+44,SS 15 [KJ29] ,2978649.0,SS 15,2978649.0
+45,Raja Chulan [MR07] ,2946194.0,Raja Chulan,2946194.0
+46,Gombak [KJ01] ,2897228.0,Gombak,2897228.0
+47,Sungai Buloh [PYL04] ,2857811.0,Sungai Buloh,2857811.0
+48,Dang Wangi [KJ12] ,2840812.0,Dang Wangi,2840812.0
+49,Sentul Timur [AG01] ,2831753.0,Sentul Timur,2831753.0
+50,Bukit Nanas [MR08] ,2762761.0,Bukit Nanas,2762761.0
+51,Salak Selatan [SP13] ,2749303.0,Salak Selatan,2749303.0
+52,Plaza Rakyat [AG08] ,2735205.0,Plaza Rakyat,2735205.0
+53,Taman Jaya [KJ20] ,2718552.0,Taman Jaya,2718552.0
+54,Bukit Jalil [SP17] ,2708921.0,Bukit Jalil,2708921.0
+55,Chow Kit [MR10] ,2657647.0,Chow Kit,2657647.0
+56,Cempaka [AG16] ,2640134.0,Cempaka,2640134.0
+57,Setiawangsa [KJ05] ,2614939.0,Setiawangsa,2614939.0
+58,Medan Tuanku [MR09] ,2608474.0,Medan Tuanku,2608474.0
+59,Merdeka [KG17] ,2572897.0,Merdeka,2572897.0
+60,Phileo Damansara [KG12] ,2535429.0,Phileo Damansara,2535429.0
+61,Bandar Tun Hussien Onn [KG29] ,2523816.0,Bandar Tun Hussien Onn,2523816.0
+62,Taman Midah [KG24] ,2517442.0,Taman Midah,2517442.0
+63,Jelatek [KJ06] ,2512381.0,Jelatek,2512381.0
+64,Maluri [AG13] ,2479090.0,Maluri,2479090.0
+65,Hang Tuah [AG09] ,2388371.0,Hang Tuah,2388371.0
+66,Lembah Subang [KJ25] ,2376950.0,Lembah Subang,2376950.0
+67,Kwasa Sentral [KG05] ,2361372.0,Kwasa Sentral,2361372.0
+68,Pandan Jaya [AG14] ,2333048.0,Pandan Jaya,2333048.0
+69,Titiwangsa [AG03] ,2238375.0,Titiwangsa,2238375.0
+70,IOI Puchong Jaya [SP24] ,2207072.0,IOI Puchong Jaya,2207072.0
+71,Putra Heights [SP31] ,2135882.0,Putra Heights,2135882.0
+72,Kampung Baru [KJ11] ,2129052.0,Kampung Baru,2129052.0
+73,Puchong Prima [SP29] ,2085274.0,Puchong Prima,2085274.0
+74,Sungai Jernih [KG33] ,2056799.0,Sungai Jernih,2056799.0
+75,Taman Pertama [KG23] ,2041508.0,Taman Pertama,2041508.0
+76,Stadium Kajang [KG34] ,2039881.0,Stadium Kajang,2039881.0
+77,Awan Besar [SP19] ,1988911.0,Awan Besar,1988911.0
+78,Batu 11 Cheras [KG30] ,1950148.0,Batu 11 Cheras,1950148.0
+79,Kinrara [SP22] ,1915056.0,Kinrara,1915056.0
+80,Pusat Bandar Puchong [SP25] ,1881367.0,Pusat Bandar Puchong,1881367.0
+81,Pandan Indah [AG15] ,1800769.0,Pandan Indah,1800769.0
+82,Cahaya [AG17] ,1789138.0,Cahaya,1789138.0
+83,Ampang Park [PYL20] ,1771793.0,Ampang Park,1771793.0
+84,Bukit Dukung [KG31] ,1768042.0,Bukit Dukung,1768042.0
+85,Sentul [AG02] ,1761960.0,Sentul,1761960.0
+86,Kelana Jaya [KJ24] ,1742525.0,Kelana Jaya,1742525.0
+87,Taman Paramount [KJ22] ,1706322.0,Taman Paramount,1706322.0
+88,Taman Bahagia [KJ23] ,1706159.0,Taman Bahagia,1706159.0
+89,Glenmarie 2 [SA07] ,1673412.0,Glenmarie 2,1673412.0
+90,Sri Raya [KG28] ,1651135.0,Sri Raya,1651135.0
+91,Cheras [SP12] ,1587283.0,Cheras,1587283.0
+92,Taipan [KJ32] ,1559847.0,Taipan,1559847.0
+93,Persiaran KLCC [PYL21] ,1538559.0,Persiaran KLCC,1538559.0
+94,USJ 7 [KJ31] ,1515813.0,USJ 7,1515813.0
+95,Bandar Utama [SA01] ,1513983.0,Bandar Utama,1513983.0
+96,Kwasa Damansara [KG04] ,1336330.0,Kwasa Damansara,1336330.0
+97,Muhibbah [SP20] ,1328654.0,Muhibbah,1328654.0
+98,Damai [KJ08] ,1298248.0,Damai,1298248.0
+99,Sultan Ismail [AG05] ,1264263.0,Sultan Ismail,1264263.0
+100,Tun Sambanthan [MR02] ,1229134.0,Tun Sambanthan,1229134.0
+101,Puchong Perdana [SP28] ,1213341.0,Puchong Perdana,1213341.0
+102,Chan Sow Lin [AG11] ,1188047.0,Chan Sow Lin,1188047.0
+103,Titiwangsa [MR11] ,1170179.0,Titiwangsa,1170179.0
+104,Bandar Tun Razak [SP14] ,1146208.0,Bandar Tun Razak,1146208.0
+105,Bandar Puteri [SP27] ,1145459.0,Bandar Puteri,1145459.0
+106,Miharja [AG12] ,1137094.0,Miharja,1137094.0
+107,Kampung Selamat [PYL03] ,1121979.0,Kampung Selamat,1121979.0
+108,Maharajalela [MR03] ,1104733.0,Maharajalela,1104733.0
+109,Putrajaya Sentral [PYL41] ,1098064.0,Putrajaya Sentral,1098064.0
+110,Alam Sutera [SP21] ,1083027.0,Alam Sutera,1083027.0
+111,Alam Megah [KJ35] ,1052125.0,Alam Megah,1052125.0
+112,Dato' Keramat [KJ07] ,1012032.0,Dato' Keramat,1012032.0
+113,USJ 21 [KJ34] ,1011986.0,USJ 21,1011986.0
+114,Wawasan [KJ33] ,1000079.0,Wawasan,1000079.0
+115,Kuchai [PYL27] ,972225.0,Kuchai,972225.0
+116,Taman Perindustrian Puchong [SP26] ,964547.0,Taman Perindustrian Puchong,964547.0
+117,Sri Petaling [SP18] ,917587.0,Sri Petaling,917587.0
+118,Metro Prima [PYL09] ,846203.0,Metro Prima,846203.0
+119,Damansara Damai [PYL05] ,793812.0,Damansara Damai,793812.0
+120,SS 18 [KJ30] ,757235.0,SS 18,757235.0
+121,Hospital Kuala Lumpur [PYL18] ,746112.0,Hospital Kuala Lumpur,746112.0
+122,Conlay [PYL22] ,676555.0,Conlay,676555.0
+123,Sentul Barat [PYL16] ,620096.0,Sentul Barat,620096.0
+124,Sungai Besi [PYL29] ,569751.0,Sungai Besi,569751.0
+125,Taman Equine [PYL36] ,542541.0,Taman Equine,542541.0
+126,Kampung Batu [PYL13] ,536333.0,Kampung Batu,536333.0
+127,Kepong Baru [PYL10] ,530354.0,Kepong Baru,530354.0
+128,Serdang Raya Utara [PYL31] ,521305.0,Serdang Raya Utara,521305.0
+129,UPM [PYL34] ,510408.0,UPM,510408.0
+130,Seksyen 7 [SA15] ,476837.0,Seksyen 7,476837.0
+131,Sungai Besi [SP16] ,472105.0,Sungai Besi,472105.0
+132,Jinjang [PYL11] ,470260.0,Jinjang,470260.0
+133,Raja Uda [PYL19] ,467088.0,Raja Uda,467088.0
+134,Stadium Shah Alam [SA10] ,466200.0,Stadium Shah Alam,466200.0
+135,Taman Naga Emas [PYL28] ,462969.0,Taman Naga Emas,462969.0
+136,Sri Damansara Barat [PYL06] ,445095.0,Sri Damansara Barat,445095.0
+137,Cyberjaya Utara [PYL39] ,432004.0,Cyberjaya Utara,432004.0
+138,Chan Sow Lin [PYL24] ,415674.0,Chan Sow Lin,415674.0
+139,Kentomen [PYL14] ,377813.0,Kentomen,377813.0
+140,Sri Damansara Timur [PYL08] ,371519.0,Sri Damansara Timur,371519.0
+141,Subang Alam [KJ36] ,369238.0,Subang Alam,369238.0
+142,Pasar Klang [SA18] ,364688.0,Pasar Klang,364688.0
+143,Putra Permai [PYL37] ,337306.0,Putra Permai,337306.0
+144,Bandar Bukit Tinggi [SA24] ,327265.0,Bandar Bukit Tinggi,327265.0
+145,Sri Delima [PYL12] ,324428.0,Sri Delima,324428.0
+146,Jambatan Kota [SA20] ,306642.0,Jambatan Kota,306642.0
+147,Johan Setia [SA26] ,289131.0,Johan Setia,289131.0
+148,Dato' Menteri - SA Sentral [SA12] ,284889.0,Dato' Menteri - SA Sentral,284889.0
+149,Serdang Raya Selatan [PYL32] ,280720.0,Serdang Raya Selatan,280720.0
+150,Cyberjaya City Centre [PYL40] ,250208.0,Cyberjaya City Centre,250208.0
+151,Kerjaya [SA09] ,250000.0,Kerjaya,250000.0
+152,Seri Andalas [SA22] ,248972.0,Seri Andalas,248972.0
+153,Sri Damansara Sentral [PYL07] ,246310.0,Sri Damansara Sentral,246310.0
+154,Serdang Jaya [PYL33] ,242967.0,Serdang Jaya,242967.0
+155,Titiwangsa [PYL17] ,239402.0,Titiwangsa,239402.0
+156,Jalan Ipoh [PYL15] ,207932.0,Jalan Ipoh,207932.0
+157,UiTM Shah Alam [SA14] ,194702.0,UiTM Shah Alam,194702.0
+158,Kayu Ara [SA02] ,189353.0,Kayu Ara,189353.0
+159,Bandar Baru Klang [SA17] ,170547.0,Bandar Baru Klang,170547.0
+160,16 Sierra [PYL38] ,154122.0,16 Sierra,154122.0
+161,Subang [SA06] ,153613.0,Subang,153613.0
+162,Damansara Idaman [SA05] ,136681.0,Damansara Idaman,136681.0
+163,Klang Jaya [SA23] ,133484.0,Klang Jaya,133484.0
+164,Taman Selatan [SA21] ,119202.0,Taman Selatan,119202.0
+165,Bandar Utama 11 [SA03] ,108082.0,Bandar Utama 11,108082.0
+166,Jalan Meru [SA19] ,74121.0,Jalan Meru,74121.0

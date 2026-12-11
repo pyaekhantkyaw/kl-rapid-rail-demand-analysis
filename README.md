@@ -54,7 +54,7 @@ kl-rapid-rail-demand-analysis/
 │   ├── 02_data_validation.ipynb    # Schema checks, completeness audits, outlier & ID gap profiling
 │   └── 03_data_cleaning.ipynb      # Label parsing, A0 rollup reconciliation, flagging & interim export
 │   ├── 04_data_integration.ipynb   # Station ID resolution, GTFS enrichment & reconciliation audit
-│   └── 05_eda.ipynb                # Temporal dynamics, station/corridor concentration & daily baselines
+│   └── 05_exploratory_analysis.ipynb              # Temporal dynamics, station/corridor concentration & daily baselines
 ├── DATA_SOURCES.md                 # Detailed documentation of data schemas and endpoints
 ├── README.md                       # Project documentation
 └── requirements.txt                # Python dependencies
@@ -72,6 +72,17 @@ kl-rapid-rail-demand-analysis/
 - [ ] **Phase 6: Business Intelligence (`powerbi/`)** – Build an interactive Power BI executive dashboard for station, line, and corridor demand exploration.
 - [ ] **Phase 7: Communication (`reports/` & `README.md`)** – Consolidate final analytical findings, model evaluation summaries, and executive documentation.
 
+---
+## Key Visualisations
+
+### Daily Passenger Demand
+![Daily demand](reports/figures/02_daily_trend.png)
+
+### Weekday Demand
+![Weekday demand](reports/figures/05_weekdays.png)
+
+### Station Demand Concentration
+![Demand concentration](reports/figures/13_concentration.png)
 ---
 
 ## Key Data Findings (Phase 1 Inspection)
@@ -104,7 +115,7 @@ Summary of dataset integrity and row counts before and after preprocessing:
 
 ### Key Discovery: Resolving 3x Ridership Triple-Counting
 
-> **Impact:** Identified and resolved a **300% (3x) inflation** in raw daily passenger totals across a 5.9M-record transit dataset by isolating `102,000` embedded aggregate summary rows (`A0: All Stations`) and reconciling them against station-level records with **zero discrepancies**.
+> **Impact:** Identified and resolved triple counting that overstated passenger demand by **200%**, reconciling 102,000 aggregate records with **zero discrepancies**.
 
 #### Root Cause
 The raw dataset mixes granular station-to-station trips with pre-calculated origin and destination totals in the same table. Summing raw rows directly counts every passenger three times:
@@ -145,7 +156,7 @@ In `05_exploratory_analysis.ipynb`, the integrated Rapid Rail dataset (`5,798,70
 | **Total Recorded Journeys** | 206,840,877 | Reconciled across all 7 aggregation views (`340` days) |
 | **Mean / Median Daily Demand** | 608,356 / 667,632 | Median exceeds mean by `59,276` due to weekend/trough pull |
 | **Peak / Trough Daily Demand** | 805,763 / 304,523 | `5 Nov 2026` vs. `22 Feb 2026` (`2.65×` peak-to-trough ratio) |
-| **Highest-Volume Month** | November (655,449/day) | Highest monthly daily average across observed calendar |
+| **Highest Average Daily Ridership** | November 2026 | With 655,449 journeys per day among complete months. |
 | **Weekday vs. Weekend Mean** | 668,763 vs. 459,187 | `-209,576` journeys (`-31.3%` on weekends; `Friday` peaks) |
 | **Flagged Unusual Days** | 35 / 340 (10.29%) | `29` low-demand (`82.9%`) and `6` high-demand (`17.1%`), all retained |
 | **Leading Station ID** | Bukit Bintang (`KG18`) | `18,506,869` total endpoint activity (`origin + destination`) |

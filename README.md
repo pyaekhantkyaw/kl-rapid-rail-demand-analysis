@@ -173,6 +173,33 @@ In `05_exploratory_analysis.ipynb`, the integrated Rapid Rail dataset (`5,798,70
 - **High-Volume Short-Hop Corridors & Directional Asymmetry:** Excluding same-station tap-ins/outs (`6,102,613` journeys; `2.95%`), the busiest directed flow is `KLCC [KJ10] → Ampang Park [KJ09]` (`798,322` journeys) versus `686,672` in reverse—forming the top two-way corridor among `6,631` fully observed pairs (`1,484,994` combined journeys; `111,650`-journey or `~7.5%` directional imbalance) for geospatial inspection in Notebook 06.
 - **Strong Weekly Seasonality for Forecasting (`Lag-7 r = 0.69`):** Autocorrelation across lags `1–28` shows substantially stronger persistence at whole-week intervals (`Pearson r = 0.69` at `lag 7`) than consecutive days (`r = 0.40` at `lag 1`), establishing a 7-day seasonal naive benchmark for Phase 5 demand modeling.
 ---
+## Key Geospatial & Spatial Analysis Outcomes (Phase 4 — Notebook 06)
+
+In `06_geospatial_analysis.ipynb`, the `166` service-line station IDs and `6,631` two-way origin–destination corridors from Notebook 05 (`206,840,877` recorded journeys across `340` days) were mapped to physical coordinates, evaluated for spatial concentration, and segmented across weekday vs. weekend regimes and corridor distances. Coordinate validation confirmed a 1-to-1 mapping (`166` IDs to `166` distinct coordinate pairs), pinpointing sharp spatial divergence behind the network-wide `-31.3%` weekend drop and providing spatial features and maps for Phase 5 modeling.
+
+### Spatial Structure & Corridor Scorecard
+
+| Metric | Result | Analytical Context |
+| :--- | ---: | :--- |
+| **Coordinate Mapping Coverage** | 166 / 166 IDs (100%) | Mapped to `166` distinct coordinate pairs; rankings unchanged |
+| **Leading Spatial Location** | Bukit Bintang (`KG18`) | Retained 1st place with `18,506,869` total endpoints |
+| **Spatial Concentration (`80%`)** | 73 / 166 locations (43.98%) | Top `10` locations = `27.0%` of total endpoint activity |
+| **Complete Weekend Reporting** | 134 / 166 locations | Eligible cohort for weekday vs. weekend spatial comparison |
+| **Largest Weekend Drop (Top 10)** | Ampang Park | Down `~17,515` endpoints per weekend day (`-55.9%`) |
+| **Largest Weekend Gain (Top 10)** | Pasar Seni | Up `+8,242` endpoints per weekend day (`+35.4%`) |
+| **Steadiest Major Hub (Top 10)** | Bukit Bintang | Fell by only `-2.6%` on weekend days vs. `-31.3%` network drop |
+| **Busiest Mapped Corridor** | KLCC ↔ Ampang Park | Led with `1,484,994` combined journeys |
+| **Top 20 Mapped Corridors Share** | 19,004,053 journeys (9.19%) | Share of all `206,840,877` network journeys carried by top `20` pairs |
+| **Distance–Volume Correlation** | Spearman `ρ = −0.296` | Across `6,631` comparable two-way corridors (negative distance decay) |
+| **Median Volume (`< 2 km` vs. `≥ 20 km`)** | 29,804 vs. 3,029 | `9.84×` higher median corridor volume on short hops under `2 km` |
+
+### Core Analytical Findings
+
+- **Divergent Weekend Spatial Regimes (`-55.9%` Commuter Drop vs. `+35.4%` Leisure Surge):** While Notebook 05 established a `-31.3%` network-wide weekend decline, evaluating the `134` locations with complete reporting reveals contrasting local dynamics among the ten busiest eligible hubs. Office-anchored `Ampang Park` experienced the steepest contraction, falling by roughly `17,515` endpoints per weekend day (`-55.9%`), whereas retail- and tourism-oriented `Pasar Seni` grew by `8,242` endpoints (`+35.4%`) and `Bukit Bintang` held nearly steady (`-2.6%`), giving the weekend spatial map a clear functional segmentation between commuter and leisure nodes.
+- **Unchanged Station Rankings & Multi-Hub Dispersion (`166` Distinct Coordinates):** Mapping all `166` ridership IDs resolved to `166` distinct coordinate pairs rather than collapsing multi-line interchanges into shared points, leaving station rankings and concentration metrics identical to Notebook 05. `Bukit Bintang [KG18]` retained first place (`18,506,869` endpoints), while the top `10` locations captured `27.0%` of activity and `73` locations (`43.98%`) were required to reach `80%`.
+- **Top Corridor Concentration (`9.19%` of Network Volume in `20` Pairs):** `KLCC ↔ Ampang Park` led all point-to-point routes with `1,484,994` journeys. Collectively, the `20` major corridors rendered on the network flow map accounted for `19,004,053` journeys—representing `9.19%` of all recorded network trips concentrated along core urban trunk links.
+- **Distance Decay with High Local Variance (`Spearman ρ = −0.296`):** Across all `6,631` comparable two-way corridors, trip volume showed a moderate negative rank correlation with route distance (`ρ = −0.296`), confirming that shorter corridors generally carry heavier passenger flows alongside substantial pair-level variation. Corridors under `2 km` recorded a median volume of `29,804` journeys—nearly ten times the `3,029` median observed on corridors of `20 km` or more.
+---
 ## Getting Started
 
 1. **Clone the repository:**

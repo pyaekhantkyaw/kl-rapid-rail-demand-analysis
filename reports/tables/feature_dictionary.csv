@@ -1,0 +1,11 @@
+field,role,definition,purpose
+date,identifier,Forecast date,Preserve chronological order
+day_of_week,feature,Monday = 0 through Sunday = 6,Represent the weekly travel pattern
+lag_1,feature,Yesterday's count,Capture recent demand
+lag_7,feature,Count seven days earlier,Compare with the same weekday last week
+lag_14,feature,Count 14 days earlier,Compare with the same weekday two weeks ago
+lag_28,feature,Count 28 days earlier,Compare with the same weekday four weeks ago
+rolling_mean_7,feature,Mean of days t−7 to t−1,Track recent weekly demand
+rolling_mean_28,feature,Mean of days t−28 to t−1,Estimate a smoother four-week level
+journeys,target,Recorded OD journeys on date t,Measure the outcome to predict
+split,partition,"Train, validation or test",Filter dates for each modelling stage

@@ -1,0 +1,8 @@
+feature,dtype,missing_before,missing_after,training_distinct_values
+day_of_week,int32,0,0,7
+lag_1,int64,1,0,256
+lag_7,int64,7,0,256
+lag_14,int64,14,0,256
+lag_28,int64,28,0,256
+rolling_mean_7,float64,7,0,256
+rolling_mean_28,float64,28,0,256

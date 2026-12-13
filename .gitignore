@@ -1,8 +1,17 @@
+# Python environment
 .venv/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# Raw data
 data/raw/*
 !data/raw/.gitkeep
+
+# Interim data
 data/interim/*
 !data/interim/.gitkeep
+
+# Generated modelling datasets
+data/processed/daily_features.parquet
+data/processed/daily_demand_features.parquet

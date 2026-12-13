@@ -200,6 +200,42 @@ In `06_geospatial_analysis.ipynb`, the `166` service-line station IDs and `6,631
 - **Top Corridor Concentration (`9.19%` of Network Volume in `20` Pairs):** `KLCC ↔ Ampang Park` led all point-to-point routes with `1,484,994` journeys. Collectively, the `20` major corridors rendered on the network flow map accounted for `19,004,053` journeys—representing `9.19%` of all recorded network trips concentrated along core urban trunk links.
 - **Distance Decay with High Local Variance (`Spearman ρ = −0.296`):** Across all `6,631` comparable two-way corridors, trip volume showed a moderate negative rank correlation with route distance (`ρ = −0.296`), confirming that shorter corridors generally carry heavier passenger flows alongside substantial pair-level variation. Corridors under `2 km` recorded a median volume of `29,804` journeys—nearly ten times the `3,029` median observed on corridors of `20 km` or more.
 ---
+## Phase 5.1 — Daily Demand Feature Engineering (Notebook 07)
+
+Prepares the modeling table for **Experiment A (one-day-ahead daily `journeys`)** using only day $t$ calendar info and demand through $t-1$. Holiday features, Experiment B (station-level), and model evaluation (Notebook 08) are out of scope.
+
+## Features (7)
+- **Calendar:** `day_of_week` (`0–6`)
+- **Lags:** `lag_1`, `lag_7`, `lag_14`, `lag_28`
+- **Rolling means:** `rolling_mean_7`, `rolling_mean_28` (shifted by 1 day, full window required)
+
+## Chronological Split (340 days → 312 model rows)
+- **History (dropped warm-up):** 1 Jan – 28 Jan 2026 (28 days)
+- **Train:** 29 Jan – 11 Oct 2026 (256 days, ~82%)
+- **Validation:** 12 Oct – 8 Nov 2026 (28 days, ~9%)
+- **Test:** 9 Nov – 6 Dec 2026 (28 days, ~9% — rolling one-day-ahead evaluation)
+
+## Key Discovery: Training Correlations
+| Feature | Pearson $r$ |
+| :--- | ---: |
+| `lag_28` | 0.66 |
+| `lag_7` | 0.64 |
+| `lag_14` | 0.63 |
+| `lag_1` | 0.39 |
+| `rolling_mean_7` | 0.22 |
+| `rolling_mean_28` | 0.14 |
+
+`lag_28` shows the strongest linear correlation with actual demand, though higher correlation does not guarantee lower prediction error—this will be tested in Notebook 08.
+
+## Verification & Limitations
+- **Zero-leakage audit:** Recomputed all 312 model rows using strictly past data (`< t`), matching within `1e-8`; Row 28 `rolling_mean_7` verified as `610,796.86`.
+- **Testing:** Original charts and real-data findings were preserved. Both notebook versions produced identical features on the same synthetic dataset, and the first five saved forecast rows were independently verified.
+- **Limitation:** Because the full original Parquet dataset was unavailable during review, a complete real-data rerun could not be independently executed.
+
+## Next Steps (Notebook 08)
+- Benchmark `lag_28`, `lag_7`, and `lag_14` on out-of-sample prediction error.
+- Use one-hot or cyclical encoding for `day_of_week` if fitting linear or distance-based models.
+---
 ## Getting Started
 
 1. **Clone the repository:**

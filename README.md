@@ -55,6 +55,8 @@ kl-rapid-rail-demand-analysis/
 │   └── 03_data_cleaning.ipynb      # Label parsing, A0 rollup reconciliation, flagging & interim export
 │   ├── 04_data_integration.ipynb   # Station ID resolution, GTFS enrichment & reconciliation audit
 │   └── 05_exploratory_analysis.ipynb              # Temporal dynamics, station/corridor concentration & daily baselines
+│   ├── 06_geospatial_analysis.ipynb    # Station network topology, spatial clustering & OD flow mapping
+│   └── 07_feature_engineering.ipynb    # One-day-ahead lags, rolling means, leakage audit & temporal splits
 ├── DATA_SOURCES.md                 # Detailed documentation of data schemas and endpoints
 ├── README.md                       # Project documentation
 └── requirements.txt                # Python dependencies

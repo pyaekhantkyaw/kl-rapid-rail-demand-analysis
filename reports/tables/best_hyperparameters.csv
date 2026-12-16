@@ -1,0 +1,10 @@
+candidate,family,feature_set,parameters,mean_mae,sd_mae,inputs,winner
+Ridge B,Ridge,B,"{""alpha"": 0.1}",45111.08102222235,6571.078471050854,"day_of_week, lag_1, lag_7, lag_14, lag_28, rolling_mean_7, rolling_mean_28",True
+Linear B,Linear,B,{},45132.11732202845,6622.036513696822,"day_of_week, lag_1, lag_7, lag_14, lag_28, rolling_mean_7, rolling_mean_28",False
+Ridge A,Ridge,A,"{""alpha"": 10.0}",42515.183133857005,9918.10102405477,"day_of_week, lag_1, lag_7, lag_14, lag_28",False
+Linear A,Linear,A,{},46404.65663474074,7094.964921464753,"day_of_week, lag_1, lag_7, lag_14, lag_28",False
+Last week,Baseline,Rule,"{""field"": ""lag_7""}",43752.2619047619,17114.31281529408,lag_7,False
+Forest B,Forest,B,"{""max_depth"": 8, ""max_features"": 0.7, ""min_samples_leaf"": 10, ""n_estimators"": 200, ""random_state"": 42}",49416.07262620115,7451.569360992303,"day_of_week, lag_1, lag_7, lag_14, lag_28, rolling_mean_7, rolling_mean_28",False
+Forest A,Forest,A,"{""max_depth"": 3, ""max_features"": 1.0, ""min_samples_leaf"": 10, ""n_estimators"": 200, ""random_state"": 42}",50676.35909176082,9813.262969624559,"day_of_week, lag_1, lag_7, lag_14, lag_28",False
+Four weeks ago,Baseline,Rule,"{""field"": ""lag_28""}",50651.46428571429,7491.0534166875805,lag_28,False
+Yesterday,Baseline,Rule,"{""field"": ""lag_1""}",97034.80952380953,10420.42808459757,lag_1,False

@@ -1,0 +1,67 @@
+{
+  "target": "journeys",
+  "unit": "network OD journeys per day",
+  "horizon_days": 1,
+  "history_condition": "Previous calendar day's total is available at prediction time.",
+  "source": "data/processed/daily_features.parquet",
+  "periods": {
+    "train": {
+      "start": "2026-01-29",
+      "end": "2026-10-11",
+      "days": 256
+    },
+    "validation": {
+      "start": "2026-10-12",
+      "end": "2026-11-08",
+      "days": 28
+    },
+    "test": {
+      "start": "2026-11-09",
+      "end": "2026-12-06",
+      "days": 28
+    }
+  },
+  "candidate": "Ridge B",
+  "family": "Ridge",
+  "feature_set": "B",
+  "feature_names": [
+    "day_of_week",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_mean_28"
+  ],
+  "selected_parameters": {
+    "alpha": 0.1
+  },
+  "prediction_floor": 0,
+  "baseline_field": null,
+  "model_file": "models/selected_model.joblib",
+  "model_sha256": "2b6ec3851faf306952f2b9d4239226cf62e8c88a45abc39ec3a04d7abad5aca6",
+  "refit_rows": 284,
+  "selection": "Validation MAE, then CV mean, CV SD, validation RMSE and simplicity. Round to 6 decimals.",
+  "cv": {
+    "folds": 3,
+    "days_per_fold": 28,
+    "gap": 0,
+    "scoring": "MAE"
+  },
+  "validation": {
+    "val_mae": 27484.7567097324,
+    "val_rmse": 34894.42276346685,
+    "val_r2": 0.8918728629493129,
+    "gain_vs_weekly_pct": 21.299061929804097
+  },
+  "weekly_validation_mae": 34923.03571428572,
+  "test_scored": false,
+  "seed": 42,
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "joblib": "1.5.3"
+  }
+}

@@ -1,0 +1,14 @@
+term,label,group,unit,fitted_mean,fitted_scale,coefficient
+weekday__day_of_week_0,Monday,Weekday,indicator active,,,107461.3250938622
+weekday__day_of_week_1,Tuesday,Weekday,indicator active,,,53126.84456134985
+weekday__day_of_week_2,Wednesday,Weekday,indicator active,,,54866.391466154055
+weekday__day_of_week_3,Thursday,Weekday,indicator active,,,66094.92762949214
+weekday__day_of_week_4,Friday,Weekday,indicator active,,,60141.416326996296
+weekday__day_of_week_5,Saturday,Weekday,indicator active,,,-170793.7740842742
+weekday__day_of_week_6,Sunday,Weekday,indicator active,,,-170897.1309935031
+demand__lag_1,Yesterday,Demand history,one fitted standard deviation,606254.309859155,120725.66404203334,45414.71477842714
+demand__lag_7,7 days ago,Demand history,one fitted standard deviation,603347.8873239437,119944.84274543337,-22440.931292244462
+demand__lag_14,14 days ago,Demand history,one fitted standard deviation,602660.5352112676,120231.73049071121,-2495.404674595828
+demand__lag_28,28 days ago,Demand history,one fitted standard deviation,600321.8309859155,120248.33299348009,297.168160835275
+demand__rolling_mean_7,7-day mean,Demand history,one fitted standard deviation,604916.0568410462,46968.121419945506,16294.671398238972
+demand__rolling_mean_28,28-day mean,Demand history,one fitted standard deviation,603422.42555332,29001.13608831767,7494.522454433251

@@ -1,0 +1,47 @@
+{
+  "evaluation": "One-day-ahead network OD journeys with observed history through yesterday",
+  "dates": {
+    "start": "2026-11-09",
+    "end": "2026-12-06",
+    "days": 28
+  },
+  "fit_through": "2026-11-08",
+  "model": "Ridge B",
+  "reference": "Last week",
+  "criterion": "lowest test MAE, weekly wins ties",
+  "preferred": "Ridge B",
+  "versions": {
+    "sklearn": "1.6.1",
+    "pandas": "2.3.3",
+    "numpy": "2.0.2",
+    "joblib": "1.5.3"
+  },
+  "inputs_sha256": {
+    "data/processed/daily_features.csv": "4ed318c466d9c66c3c90e542433d96677ec1caf06f7b9044e3db46bec5ee75d4",
+    "models/selected_model.joblib": "2b6ec3851faf306952f2b9d4239226cf62e8c88a45abc39ec3a04d7abad5aca6",
+    "models/model_metadata.json": "5e7f7c597bcaf74702e61e6f0db155507ac5c508ebb2f672db81c759990fe0fc",
+    "reports/tables/validation_predictions.csv": "406849c501d396242beb2e78646441010d49682c5a76d281f5d06a21e4743387",
+    "reports/tables/model_validation_comparison.csv": "63a87f992ad912a76b39d91a85028b320821bc9bb375724f515ceed93a3f60fb"
+  },
+  "outputs_sha256": {
+    "reports/tables/test_predictions.csv": "e8a4917c0c705d03644212e2da1458fbf859c75f9c8ccc30814bf14911dca4f0",
+    "reports/tables/test_model_metrics.csv": "66a5b73521257a79aebb6058c57a3ce9acd646d4d3521f7578284f3e20eccdd9",
+    "reports/tables/validation_test_comparison.csv": "841db1e8470839eb2f27d1c00be34002c7f33dd88bc456d58f5dd9a7a604658a",
+    "reports/tables/weekday_error_analysis.csv": "e5eb76669e3862c98352cf542bbd96aa7fbe89eb89e768da50a29b919c7bec48",
+    "reports/tables/day_type_error_analysis.csv": "b7ccfbec67921aee21d350b6c5907523045e62a35d06a8aa5e43203f11ec8862",
+    "reports/tables/weekly_test_performance.csv": "54c0e9d6de0b769d546088d3a54830bc47add855af3177c8d9cf815931b3ec39",
+    "reports/tables/largest_forecast_errors.csv": "da2a8894de2f8a90f559f146a390ec6d590d702e605dd967604e20b2a57bd250",
+    "reports/tables/ridge_coefficients.csv": "ebcb6616ffe8899cea72f243ed8c2cf320062f9058e94f279ce39eaf63eb1861",
+    "reports/tables/prediction_contributions.csv": "2f52bb2b62b5d2ad4cbd0783f693ccf099cadfe71155f87507856276895d4ce7",
+    "reports/figures/test_actual_vs_predicted.png": "2b0077c548f2da1dca2229c35819416e5f5a5e5e9a3076dc19806de81ccac7bb",
+    "reports/figures/test_model_comparison.png": "2979b631cf0333e4c89a69b33d5b6bfe6f4f419b30600188a0d7d8953033a859",
+    "reports/figures/validation_test_comparison.png": "1be5efe3b89b4bdc81c16f3312d96da222cc335bc82b832b875825c74009b837",
+    "reports/figures/test_error_diagnostics.png": "853eeb77e41264341b233afe6e4f7efac1d05a54928f59b362f6c27be0a8a500",
+    "reports/figures/weekday_forecast_errors.png": "ef3e4b1f9f888d98785c6a4b1e8834a7a86fa2d108861ef97d22662718b26325",
+    "reports/figures/weekly_forecast_stability.png": "a59ff289839d53c7ae21681a2778d67e71996b960668fd9aa21d126ee9a39ca0",
+    "reports/figures/largest_forecast_errors.png": "ae96d0faa29c0766a79e7206eeea8e382cbfa4a325f942970fac8d3f3e8b40f3",
+    "reports/figures/ridge_coefficients.png": "be64ffb4deb15e426af873ec5d2e754f128c540b04064c38a7c8a09c1edf31f2",
+    "reports/figures/prediction_contributions.png": "070ea8bd43f10240c47efd3edc9592b38d24fda473f0a43d11db9756f439f4ca",
+    "reports/final_evaluation_summary.md": "bb76e2acd0ecf49065ce0ad5966c1f797d6f9201aaee92a23493b1283eeee7d2"
+  }
+}

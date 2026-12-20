@@ -15,3 +15,4 @@ data/interim/*
 # Generated modelling datasets
 data/processed/daily_features.parquet
 data/processed/daily_demand_features.parquet
+tests/testing_readme.md
